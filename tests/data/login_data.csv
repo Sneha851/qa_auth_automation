@@ -1,0 +1,5 @@
+username,password,expected
+admin,admin123,success
+user,user123,success
+admin,wrong,fail
+wrong,user123,fail
